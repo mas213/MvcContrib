@@ -18,7 +18,7 @@ namespace MvcContrib.UnitTests.UI.DataList
         [SetUp]
         public void Setup()
         {
-            _datasource = new List<string> { "test1", "test2" };
+            _datasource = new List<string> { "test1", "test2", "test3" };
             _context = MvcMockHelpers.DynamicHttpContextBase();
         }
 
